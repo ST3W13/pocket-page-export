@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Turn text or basic Markdown into a standalone, printable HTML page."><title>Pocket Page | Printable HTML</title><link rel="stylesheet" href="./style.css"></head>
+<body><header class="mast"><div class="shell brand"><span class="mark" aria-hidden="true">▤</span> Pocket Page</div></header>
+<main class="shell"><div class="intro"><h1>One page. Yours to keep.</h1><p>Turn notes, recipes, or instructions into a clean HTML file you can open and print anywhere. It carries its own styles and works without internet access.</p></div>
+<div class="grid"><section class="panel" aria-labelledby="edit-title"><h2 id="edit-title">Write or paste</h2><form id="editor"><div class="fields">
+<label class="field">Page title<input name="title" maxlength="120" placeholder="Untitled page"></label>
+<label class="field">Format<select name="format"><option value="markdown">Basic Markdown</option><option value="text">Plain text</option></select></label>
+<label class="field">Page content<textarea name="source" rows="12" maxlength="120000" placeholder="# Heading"></textarea></label>
+<p class="hint">Markdown: headings, lists, quotes, code, bold, and emphasis. HTML, links, and images stay as text.</p>
+</div><div class="actions"><button type="submit">Download HTML</button><button type="button" class="secondary" id="sample">Use sample</button></div><p class="status" id="status" role="status"></p></form></section>
+<section class="panel" aria-labelledby="preview-title"><h2 id="preview-title">Page preview</h2><div class="paper preview"><div id="preview-host"></div></div></section></div>
+<footer class="footer">Your text is processed in this browser. Nothing is stored or uploaded.</footer></main>
+<script type="module" src="./app.mjs"></script></body></html>
